@@ -1,0 +1,13 @@
+# Explainability Module Requirements
+# Install these in addition to base requirements
+
+# LLaVA and dependencies
+git+https://github.com/haotian-liu/LLaVA.git
+transformers==4.37.2
+
+# Quantization support
+bitsandbytes>=0.41.0
+#accelerate>=0.24.0
+
+# Analysis tools
+scipy>=1.10.0

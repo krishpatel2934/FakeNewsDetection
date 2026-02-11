@@ -1,0 +1,83 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Model checkpoints & outputs
+# =========================
+checkpoints/
+results/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# =========================
+# Data (optional – only if raw data shouldn't be tracked)
+# =========================
+data/
+*.csv
+*.tsv
+*.jsonl
+
+# If you want to keep small example data, remove the above
+# and instead do something like:
+# data/*
+# !data/README.md
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
+
+
+LLaVa

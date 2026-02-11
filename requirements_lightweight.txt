@@ -1,0 +1,25 @@
+# Core ML Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.35.0
+accelerate>=0.24.0
+peft>=0.6.0
+
+# Dataset & Data Processing
+datasets>=2.14.0
+Pillow>=10.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Utilities
+tqdm>=4.65.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# File handling
+requests>=2.31.0
+
+# Optional
+sentencepiece>=0.1.99
+protobuf>=3.20.0
